@@ -31,15 +31,15 @@
 		<dc:title id="title">A Daughter of the Samurai</dc:title>
 		<meta property="file-as" refines="#title">Daughter of the Samurai, A</meta>
 		<dc:subject id="subject-1">Sugimoto, Etsuko, 1873-1950</dc:subject>
-		<dc:subject id="subject-2">Japanese--Ohio--Cincinnati--Biography</dc:subject>
-		<dc:subject id="subject-3">Immigrants--United States--Biography</dc:subject>
-		<dc:subject id="subject-4">Women--Japan--Biography</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">nr97043966</meta>
+		<dc:subject id="subject-2">Japanese--Ohio--Cincinnati--Biography</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">Unknown</meta>
+		<dc:subject id="subject-3">Immigrants--United States--Biography</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008104297</meta>
+		<dc:subject id="subject-4">Women--Japan--Biography</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008113706</meta>
 		<meta property="schema:genre">Autobiography</meta>
